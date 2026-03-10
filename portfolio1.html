@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Likhitha Reddy | Portfolio</title>
+
+<!-- Poppins Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- React CDN -->
+<script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#f7f5f5;
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:rgba(0, 0, 0, 0.605);
+color:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+/* Hero (Name Area) */
+
+.hero{
+height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:rgba(0, 0, 0, 0.636);
+text-align:center;
+}
+
+.hero h1{
+font-size:65px;
+font-weight:700;
+letter-spacing:3px;
+margin:0;
+color:white;
+}
+
+.hero p{
+font-size:18px;
+color:white;
+margin-top:10px;
+}
+
+/* Sections */
+
+section{
+padding:60px;
+text-align:center;
+}
+
+/* Education */
+
+.edu-card{
+background:white;
+width:320px;
+margin:auto;
+padding:25px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Skills */
+
+.skills{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.skill{
+background:white;
+padding:20px;
+border-radius:10px;
+width:120px;
+}
+
+.skill img{
+width:60px;
+}
+
+/* Projects */
+
+.projects{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.project{
+background:white;
+width:280px;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.project img{
+width:100%;
+height:170px;
+object-fit:cover;
+}
+
+/* Contact */
+
+.contact{
+background:#222;
+color:white;
+padding:40px;
+}
+
+.contact a{
+color:#4da6ff;
+text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="root"></div>
+
+<script type="text/babel">
+
+function App(){
+
+return(
+
+<div>
+
+<nav>
+<h2>Likhitha Reddy</h2>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<div className="hero">
+
+<h1>LIKHITHA REDDY</h1>
+
+<p>Full Stack Developer | B.Tech 2nd Year Student</p>
+
+</div>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+I am Likhitha Reddy, a passionate student interested in web development
+and programming. I enjoy building websites using HTML, CSS, JavaScript,
+and Python.
+</p>
+
+</section>
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div className="edu-card">
+
+<h3>B.Tech - Computer Science Engineering</h3>
+
+<p><b>Year:</b> 2nd Year</p>
+
+<p><b>College:</b> Vignan University</p>
+
+<p><b>CGPA:</b> 7.7</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div className="skills">
+
+<div className="skill">
+<img src="https://cdn-icons-png.flaticon.com/512/732/732212.png"/>
+<p>HTML</p>
+</div>
+
+<div className="skill">
+<img src="https://cdn-icons-png.flaticon.com/512/732/732190.png"/>
+<p>CSS</p>
+</div>
+
+<div className="skill">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png"/>
+<p>JavaScript</p>
+</div>
+
+<div className="skill">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png"/>
+<p>Python</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div className="projects">
+
+<div className="project">
+
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"/>
+
+<h3>Travel Agency Website</h3>
+
+<p>
+A responsive travel agency website where users explore destinations,
+view hotels, and plan trips.
+</p>
+
+</div>
+
+<div className="project">
+
+<img src="https://as2.ftcdn.net/v2/jpg/02/30/37/93/1000_F_230379361_GdzubTAT5hxPTuNMMQq5TkLYNKM6WoCc.jpg"/>
+
+<h3>Quiz Application</h3>
+
+<p>
+A quiz application that allows users to answer questions and see their score.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" className="contact">
+
+<h2>Contact</h2>
+
+<p>
+GitHub:
+<a href="https://github.com/yourusername" target="_blank">
+ https://github.com/yourusername
+</a>
+</p>
+
+<p>
+Email:
+<a href="mailto:likhitha@example.com">
+ likhitha@example.com
+</a>
+</p>
+
+<p>
+LinkedIn:
+<a href="https://www.linkedin.com/in/yourprofile" target="_blank">
+ https://www.linkedin.com/in/yourprofile
+</a>
+</p>
+
+</section>
+
+</div>
+
+);
+
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
+
+</script>
+
+</body>
+</html>
